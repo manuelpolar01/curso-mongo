@@ -1,0 +1,27 @@
+[{
+  "_id": {
+    "$oid": "69a577365f820a0b19f3a68f"
+  },
+  "title": "backed 2",
+  "description": " segunda parte del curso",
+  "students": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69a577445f820a0b19f3a691"
+  },
+  "title": "backed 3",
+  "description": " tercera parte del curso",
+  "students": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69a5cd640cfc5259d18afa0c"
+  },
+  "title": "backed 1",
+  "description": " primera parte del curso",
+  "students": [],
+  "__v": 0
+}]

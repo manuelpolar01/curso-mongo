@@ -1,0 +1,13 @@
+[{
+  "_id": {
+    "$oid": "69a6da6e4cd11a3c1ebe3f60"
+  },
+  "title": "backed 0001",
+  "description": " questo e il primo corso de backed",
+  "students": [
+    {
+      "$oid": "69a6d2fb4137daa113e99e9f"
+    }
+  ],
+  "__v": 1
+}]

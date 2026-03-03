@@ -1,0 +1,19 @@
+<h1>Subir Imagen</h1>
+
+<form action="/upload" method="POST" enctype="multipart/form-data">
+  <input type="file" name="archivo" required>
+  <button type="submit">Subir</button>
+</form>
+
+{{#if success}}
+  <p style="color:green;">{{success}}</p>
+  <p>Nombre del archivo: {{file}}</p>
+
+  <img src="{{fileUrl}}" 
+       alt="Imagen subida"
+       style="max-width:300px; margin-top:10px;">
+{{/if}}
+
+{{#if error}}
+  <p style="color:red;">{{error}}</p>
+{{/if}}

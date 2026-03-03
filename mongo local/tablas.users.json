@@ -1,0 +1,27 @@
+[{
+  "_id": {
+    "$oid": "69a5797b5f820a0b19f3a696"
+  },
+  "name": "hugo",
+  "email": "notengo@hotamail.com",
+  "age": 40,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69a579975f820a0b19f3a69a"
+  },
+  "name": "bertha",
+  "email": "notengo2@hotamail.com",
+  "age": 56,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69a579cf5f820a0b19f3a6a0"
+  },
+  "name": "pablo",
+  "email": "notengo3@hotamail.com",
+  "age": 10,
+  "__v": 0
+}]
